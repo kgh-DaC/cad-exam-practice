@@ -2,7 +2,7 @@
 (function(){
   var me=document.currentScript.src, base=me.replace(/assets\/nav\.js.*$/,'');
   var path=location.pathname;
-  var ch=[['01-autocad-template/','1장 AutoCAD 템플릿',1],['02-nx-drafting/','2장 NX Drafting',0],['03-freecad-answers/','3장 FreeCAD 모범답안',1]];
+  var ch=[['01-autocad-template/','1장 AutoCAD 템플릿',1],['02-nx-drafting/','2장 NX Drafting',0],['03-freecad-answers/','3장 기계요소설계 연습 모델',1]];
   var links=ch.map(function(c){
     var on=path.indexOf('/'+c[0])>=0;
     return c[2]?'<a class="ch'+(on?' on':'')+'" href="'+base+c[0]+'">'+c[1]+'</a>'
