@@ -3,7 +3,6 @@
   {
    "id": "s01",
    "title": "새 도면 작성",
-   "src": "src/s01.jpg",
    "srcText": "ctrl+N → acadiso.dwt (단위 mm)",
    "spec": {
     "템플릿": "acadiso.dwt",
@@ -25,7 +24,6 @@
   {
    "id": "s02",
    "title": "도면 한계 설정",
-   "src": "src/s02.jpg",
    "srcText": "Limits → 0,0 → 420,297 (A3) 또는 297,210 (A4). F7 그리드, F8 직교, F9 스냅",
    "spec": {
     "왼쪽 아래 구석": "0,0",
@@ -56,7 +54,6 @@
   {
    "id": "s03",
    "title": "도면층 만들기",
-   "src": "src/s03.jpg",
    "srcText": "LA (or layer) — 윤곽선·외형선·숨은선·가는선·중심선·가상선·문자",
    "spec": {
     "윤곽선": "cyan(4) / continuous",
@@ -91,7 +88,6 @@
   {
    "id": "s04",
    "title": "문자 스타일",
-   "src": "src/s04.jpg",
    "srcText": "ST(or style) → 새로 만들기: isocp, 글꼴 isocp.shx (큰 글꼴 사용 체크), 큰 글꼴 whgtxt.shx",
    "spec": {
     "스타일 이름": "isocp",
@@ -120,7 +116,6 @@
   {
    "id": "s05",
    "title": "치수 스타일",
-   "src": "src/s05.jpg",
    "srcText": "D (or dimstyle) → 새로 만들기: 치수 → 선/기호 및 화살표/문자/맞춤/1차 단위 탭 설정",
    "spec": {
     "[선] 치수선": "빨간색, 기준선 간격 8",
@@ -168,7 +163,6 @@
   {
    "id": "s06",
    "title": "윤곽선·센터마크",
-   "src": "src/s06a.jpg",
    "srcText": "rec 0,0 – 420,297 (layer defpoints) → O 10 (layer 윤곽선) → O 5 (delete) → L (layer 외형선) → trim",
    "spec": {
     "용지 외곽": "0,0 ~ 420,297, Defpoints 도면층(인쇄 안 됨)",
@@ -203,7 +197,6 @@
   {
    "id": "s07",
    "title": "표제란·부품란",
-   "src": "src/s07b.jpg",
    "srcText": "뒷장 참고 · dt – j – mc – click – 3.5 – 0 – 비번호 · pl · 본체 주강 SC450, 주철 GC250",
    "spec": {
     "비번호란": "윤곽선 왼쪽 위 모서리에 붙여 폭 100 × 높이 20. 위·왼쪽은 윤곽선을 그대로 쓰고, 나머지 선은 모두 가는선(빨강)",
@@ -233,7 +226,6 @@
   {
    "id": "s08",
    "title": "주서 기입",
-   "src": "src/s08.jpg",
    "srcText": "mt (size 5, 3.5) · 주서(5) · 1~7항 (5. 파커라이징, 6. 기어치부 열처리는 원문에서 취소선 = 이번 과제 제외)",
    "spec": {
     "위치": "부품란 위 오른쪽 (MT 삽입점 약 294,161, 폭 약 109)",
@@ -260,7 +252,6 @@
   {
    "id": "s09",
    "title": "다듬질(표면거칠기) 기호",
-   "src": "src/s09.jpg",
    "srcText": "Pol 6 – click – c(외접) – 3.5 – pl – x / len – t – 9 / c – 3p / l – 5, 11.5 / dt (2.5) / arrayclassic polar 4, 360 / c 6 (yellow) / dt mc 5 (green) / sc 2 (green)",
    "spec": {
     "기준 V": "짧은 변: 꼭짓점에서 높이 3.5 (60° V), 긴 변: 길이 9 (LEN – T – 9)",
@@ -299,7 +290,6 @@
   {
    "id": "s10",
    "title": "인쇄하기",
-   "src": "src/s10b.jpg",
    "srcText": "ctrl + P · cyan 0.7mm, green 0.5mm, yellow 0.35mm, red 0.25mm (플롯 스타일 테이블 편집기에서 색상별 선가중치, 색상 Black)",
    "spec": {
     "cyan(윤곽선)": "0.7 mm",
@@ -329,7 +319,6 @@
   {
    "id": "s11",
    "title": "완성 확인 · 참고 템플릿",
-   "src": "src/s07b.jpg",
    "srcText": "최종 결과: 도면 한계 A3, 도면층 7개, isocp 문자 스타일, '치수' 치수 스타일, 윤곽선·센터마크·비번호란·부품란·주서·다듬질 기호",
    "spec": {
     "저장": "SAVEAS → 시험장 지정 폴더, 파일 형식 지시에 따름(예: AutoCAD 2018 도면)",

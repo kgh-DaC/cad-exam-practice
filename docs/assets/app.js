@@ -8,7 +8,7 @@
     const s=steps[cur];
     list.innerHTML=steps.map((t,i)=>`<button class="${i===cur?'on':''} ${done.has(t.id)?'done':''}" data-i="${i}">${i+1}. ${esc(t.title)}</button>`).join('');
     const spec=s.spec?`<table><tr><th>항목</th><th>규격</th></tr>${Object.entries(s.spec).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>`:'';
-    document.getElementById('srcview').innerHTML=`<h2>${esc(s.title)}</h2>${s.src?`<img src="${s.src}" alt="원문">`:''}<p>${esc(s.srcText)}</p>${spec}`;
+    document.getElementById('srcview').innerHTML=`<h2>${esc(s.title)}</h2><p class="srctext">${esc(s.srcText)}</p>${spec}`;
     document.getElementById('howview').innerHTML=`<h2>실행 방법</h2>`+(s.how||[]).map((h,i)=>`<div class="how"><span class="n">${i+1}</span>${esc(h.text)} ${h.cmd?`<code class="cmd">${esc(h.cmd)}</code>`:''}
       ${h.img?`<div><a href="${h.img}" target="_blank" title="크게 보기"><img src="${h.img}" alt="캡처" loading="lazy"></a></div>`:(h.capture==='missing'?'<div class="missing">캡처 준비 중</div>':'')}</div>`).join('')
       +(s.check?`<div class="check">✔ 확인: ${esc(s.check)}</div>`:'')+(s.tip?`<div class="tip">💡 ${esc(s.tip)}</div>`:'')
