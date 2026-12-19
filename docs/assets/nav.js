@@ -18,7 +18,7 @@
    +'@media (max-width:640px){.org img{height:36px}.org-dept{font-size:.9rem}}';
   document.head.appendChild(st);
   var d=document.createElement('div'); d.className='org';
-  d.innerHTML='<a href="'+base+'01-autocad-template/"><img src="'+base+'assets/logo.png" alt="한국폴리텍대학 광주캠퍼스 로고"></a><span class="org-dept">Dept. Mechanical System</span><nav class="chs">'+links+'<a class="toc" href="'+base+'toc.html">전체 목차</a></nav>';
+  d.innerHTML='<a href="'+base+'01-autocad-template/"><img src="'+base+'assets/logo.png?v=7" alt="한국폴리텍대학 광주캠퍼스 로고"></a><span class="org-dept">Dept. Mechanical System</span><nav class="chs">'+links+'<a class="toc" href="'+base+'toc.html">전체 목차</a></nav>';
   document.body.insertBefore(d,document.body.firstChild);
   document.documentElement.style.setProperty('--orgH',d.offsetHeight+'px');
 })();
