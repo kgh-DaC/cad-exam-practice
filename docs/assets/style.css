@@ -1,7 +1,7 @@
 *{box-sizing:border-box}body{margin:0;font-family:"Malgun Gothic",system-ui,sans-serif;color:#1d2330;background:#f4f5f7}
 header{display:flex;gap:16px;align-items:baseline;padding:10px 20px;background:#1d2330;color:#fff;flex-wrap:wrap}
 header a{color:#9cc3ff}header h1{font-size:18px;margin:0}header p{margin:0;opacity:.75;font-size:14px}#progress{margin-left:auto;font-size:13px}
-main{display:grid;grid-template-columns:minmax(260px,26%) 1fr;height:calc(100vh - 52px)}
+main{display:grid;grid-template-columns:minmax(260px,26%) 1fr;height:calc(100vh - 52px - var(--orgH,55px))}
 section{overflow:auto;padding:16px}#left{border-right:1px solid #d5d9e0;background:#fff}
 #steplist{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 #steplist button{border:1px solid #c8cdd6;background:#fff;border-radius:6px;padding:4px 9px;cursor:pointer;font-size:13px}
