@@ -16,3 +16,4 @@ code.cmd{background:#1d2330;color:#ffd866;padding:2px 7px;border-radius:4px;font
 .pager{display:flex;justify-content:space-between}.pager button{padding:8px 16px}
 @media(max-width:900px){main{grid-template-columns:1fr;height:auto}}
 .srctext{background:#f4f5f7;border-left:4px solid #2f6fde;padding:8px 10px;font-size:14px}#left table{width:100%}
+.ref{background:#eef4ff;border:1px solid #b9cdf5;border-left:4px solid #2f6fde;border-radius:6px;padding:8px 12px;margin-top:10px;font-size:14px}.ref p{margin:4px 0}
