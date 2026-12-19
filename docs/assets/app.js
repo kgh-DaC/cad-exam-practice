@@ -10,7 +10,7 @@
     const spec=s.spec?`<table><tr><th>항목</th><th>규격</th></tr>${Object.entries(s.spec).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>`:'';
     document.getElementById('srcview').innerHTML=`<h2>${esc(s.title)}</h2><p class="srctext">${esc(s.srcText)}</p>${spec}`;
     document.getElementById('howview').innerHTML=`<h2>실행 방법</h2>`+(s.how||[]).map((h,i)=>`<div class="how"><span class="n">${i+1}</span>${esc(h.text)} ${h.cmd?`<code class="cmd">${esc(h.cmd)}</code>`:''}
-      ${h.img?`<div><a href="${h.img}${V}" target="_blank" title="크게 보기"><img src="${h.img}${V}" alt="캡처" loading="lazy"></a></div>`:(h.capture==='missing'?'<div class="missing">캡처 준비 중</div>':'')}${h.note?`<div class="ref"><b>📘 참고</b>${h.note.map?h.note.map(x=>`<p>${esc(x)}</p>`).join(''):`<p>${esc(h.note)}</p>`}</div>`:''}</div>`).join('')
+      ${h.img?`<div><a href="${h.img}${V}" target="_blank" title="크게 보기"><img src="${h.img}${V}" alt="캡처" loading="lazy"></a></div>`:(h.capture==='missing'?'<div class="missing">캡처 준비 중</div>':'')}${h.note?`<div class="ref"><b>📘 참고</b>${h.note.map?h.note.map(x=>`<p>${esc(x)}</p>`).join(''):`<p>${esc(h.note)}</p>`}${(h.note_img||[]).map(m=>`<figure><a href="${m.src}${V}" target="_blank"><img src="${m.src}${V}" alt=""></a>${m.cap?`<figcaption>${esc(m.cap)}</figcaption>`:''}</figure>`).join('')}</div>`:''}</div>`).join('')
       +(s.check?`<div class="check">✔ 확인: ${esc(s.check)}</div>`:'')+(s.tip?`<div class="tip">💡 ${esc(s.tip)}</div>`:'')
       +`<label><input type="checkbox" id="dn" ${done.has(s.id)?'checked':''}> 이 단계 완료</label>`;
     document.getElementById('dn').onchange=e=>{e.target.checked?done.add(s.id):done.delete(s.id);localStorage.setItem(key,JSON.stringify([...done]));render();};
