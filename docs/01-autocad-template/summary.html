@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1장 전체 과정 요약 — AutoCAD 시험용 템플릿</title>
+<style>
+body{margin:0;background:#e9ecf1;font-family:"Malgun Gothic",system-ui,sans-serif;color:#111}
+.bar{max-width:1060px;margin:14px auto 0;display:flex;gap:8px;justify-content:flex-end}
+.bar button,.bar a{font:inherit;font-size:14px;padding:6px 12px;border:1px solid #c9d2e3;border-radius:6px;background:#fff;color:#1d2330;text-decoration:none;cursor:pointer}
+.page{max-width:1060px;margin:12px auto 30px;background:#fff;box-shadow:0 2px 10px #0002;padding:34px 40px;column-count:2;column-gap:44px;font-size:15px;line-height:1.75}
+h2{font-size:17px;font-style:italic;text-decoration:underline;margin:18px 0 4px;break-after:avoid}
+h2:first-child{margin-top:0}
+.sec{break-inside:avoid;margin-bottom:6px}
+p{margin:0}
+code{font-family:Consolas,"Malgun Gothic",monospace;background:#f1f3f6;padding:0 4px;border-radius:3px}
+table{border-collapse:collapse;margin:4px 0 2px;font-size:14px}
+td{border:1px solid #333;padding:1px 10px}
+.ind{padding-left:14px}
+.red{color:#d11}
+.del{text-decoration:line-through;color:#888}
+img{max-width:100%;display:block;margin:6px 0;border:1px solid #ccc}
+.full{column-span:all;margin-top:14px}
+.small{font-size:13px;color:#555}
+@media(max-width:760px){.page{column-count:1;padding:20px}}
+@media print{body{background:#fff}.bar,.org{display:none!important}.page{box-shadow:none;margin:0;max-width:none;padding:10mm}}
+</style></head>
+<body><script src="../assets/nav.js?v=8"></script>
+<div class="bar"><a href="./#s12">← 12단계로</a><button onclick="print()">인쇄 / PDF 저장</button></div>
+<div class="page">
+
+<div class="sec"><h2>1. 새 도면 작성</h2>
+<p><code>Ctrl+N</code> → acadiso.dwt (단위 mm)</p></div>
+
+<div class="sec"><h2>2. 도면 한계 설정</h2>
+<p><code>LIMITS</code> → 0,0 → 420,297 (A3) / 297,210 (A4)</p>
+<p><code>Z</code> → <code>A</code> 화면 맞춤 · Enter 대신 Space bar</p>
+<p>* F7 그리드, F8 직교, F9 스냅 (켜기/끄기)</p>
+<p class="small">그리드를 한계 안에만: GRIDDISPLAY → 2 (기본 3)</p></div>
+
+<div class="sec"><h2>3. 도면층 만들기</h2>
+<p><code>LA</code> → 새 도면층(Alt+N) → 색상·선종류(로드)</p>
+<table>
+<tr><td>윤곽선</td><td>cyan (4)</td><td>continuous</td></tr>
+<tr><td>외형선</td><td>green (3)</td><td>continuous</td></tr>
+<tr><td>숨은선</td><td>yellow (2)</td><td>hidden</td></tr>
+<tr><td>가는선</td><td>red (1)</td><td>continuous</td></tr>
+<tr><td>중심선</td><td>red (1)</td><td>center</td></tr>
+<tr><td>가상선</td><td>red (1)</td><td>phantom</td></tr>
+<tr><td>문자</td><td>yellow (2)</td><td>-</td></tr>
+</table></div>
+
+<div class="sec"><h2>4. 문자 스타일</h2>
+<p><code>ST</code> → 새로 만들기 : isocp</p>
+<p>SHX 글꼴 : isocp.shx (큰 글꼴 사용 체크)</p>
+<p>큰 글꼴 : whgtxt.shx · 높이 0 → 적용 → 현재로 설정</p></div>
+
+<div class="sec"><h2>5. 치수 스타일</h2>
+<p><code>D</code> → 새로 만들기 : 치수 → 계속</p>
+<p>선 탭</p><p class="ind">; 치수선 : 빨간색, 기준선 간격 8</p><p class="ind">; 치수보조선 : 빨간색, 연장 2, 간격띄우기 1</p>
+<p>기호 및 화살표 탭</p><p class="ind">; 화살표 3 · 반지름 꺾기 60</p>
+<p>문자 탭</p><p class="ind">; isocp, 노란색, 3.5 · 간격띄우기 1 · 치수선에 정렬</p>
+<p>맞춤 탭</p><p class="ind">; 전체 축척 1 · 치수보조선 사이에 치수선 그리기 체크</p>
+<p>1차 단위 탭</p><p class="ind">; 선형 : 십진, 0.000, 마침표, 후행</p><p class="ind">; 각도 : 십진 도수, 0.00, 후행</p>
+<p>→ 확인 → 현재로 설정 → 닫기</p></div>
+
+<div class="sec"><h2>6. 윤곽선·센터마크 그리기</h2>
+<p><code>REC</code> 0,0 – 420,297 (layer : Defpoints)</p>
+<p><code>O</code> 10 (layer : 윤곽선)</p>
+<p><code>O</code> 5 (보조 사각형 → 나중에 삭제)</p>
+<p><code>L</code> 가로·세로 중간점 연결 (layer : 외형선)</p>
+<p><code>TR</code> 가장 안쪽 사각형 기준으로 자르기 → <code>E</code> 삭제</p>
+<p class="small">센터마크 길이 15 (용지 끝 → 10 + 5)</p></div>
+
+<div class="sec"><h2>7. 표제란·부품란 그리기</h2>
+<p>비번호란 100 × 20 (가는선) · 부품란 폭 120 = 15·45·25·15·20</p>
+<p>행 높이 10 · 표제(작품명·척도·각법) 20</p>
+<p><code>DT</code> – J – MC – 클릭 – 3.5 – 0 – 비번호</p>
+<p>x=290 세로선 외형선 · y=30 가로선 문자층(중간선) · 나머지 가는선</p>
+<p>재질 예 : 본체 주강 SC450, 주철 GC250</p></div>
+
+<div class="sec"><h2>8. 주서 기입</h2>
+<p><code>MT</code> (제목 5, 본문 3.5)</p>
+<p>주서</p>
+<p>1. 일반공차 - 가공부 : KS B ISO 2768-m</p>
+<p class="ind" style="padding-left:6.3em">주조부 : KS B 0250-CT11</p>
+<p class="ind red" style="padding-left:6.3em">주강부 : KS B 0418-B급</p>
+<p>2. 도시되고 지시없는 모따기는 1x45°, 필렛과 라운드는 R3</p>
+<p>3. 일반모따기는 0.2x45° (<code>%%d</code>)</p>
+<p>4. √ 부위 외면 명녹색 도장, 내면 광명단 도장 (품번 1)</p>
+<p>5. 기어치부 열처리 H<sub>R</sub>C 50±2 (<code>%%p</code>, 스택)</p>
+<p>6. 표면거칠기 : w = Ra12.5 · x = Ra3.2 · y = Ra0.2</p>
+<p class="del">파커라이징 처리 (제외)</p></div>
+
+<div class="sec"><h2>9. 다듬질 기호 그리기</h2>
+<p><code>POL</code> – 6 – click – C(외접) – 3.5 – <code>PL</code> – <code>X</code></p>
+<p><code>LEN</code> – T – 9 · <code>C</code> – 3P · <code>L</code> – 5, 11.5</p>
+<p><code>DT</code> (2.5) w / x / y</p>
+<p><code>ARRAYCLASSIC</code> – 극배열 – 4, 360 · y 2개 삭제 – <code>CP</code></p>
+<p><code>C</code> – 6 (yellow) · <code>DT</code> – J – MC – 원의 중심 – 5 (green)</p>
+<p>다듬질 기호 <code>SC</code> – 2 (green)</p>
+<img src="img/sum-sym.jpg" alt="품번과 다듬질 기호"></div>
+
+<div class="sec"><h2>10. 인쇄하기</h2>
+<p><code>Ctrl+P</code> → DWG To PDF · ISO A3 · 윈도우 · 1:1 · 중심</p>
+<p>monochrome.ctb 편집 (모든 색 Black)</p>
+<p>cyan 0.7mm, green 0.5mm, yellow 0.35mm, red 0.25mm</p></div>
+
+<div class="sec"><h2>11. 저장</h2>
+<p><code>SAVEAS</code> → 지정 형식 (예: AutoCAD 2018) · 템플릿은 .dwt</p></div>
+
+<div class="full"><h2>완성 템플릿</h2>
+<img src="img/sum-sheet.jpg" alt="완성 템플릿 화면"></div>
+</div>
+<script>if(window!==top){document.querySelector(".org")?.remove();document.querySelector(".bar a")?.remove()}</script>
+</body></html>
