@@ -1,5 +1,5 @@
 {
- "version": "20261219-7",
+ "version": "20261219-8",
  "steps": [
   {
    "id": "s01",
@@ -98,11 +98,37 @@
      "cmd": "Alt+N"
     },
     {
-     "text": "색상 칸을 클릭 → '색상 선택'의 색인 색상에서 번호 입력(4 cyan, 3 green, 2 yellow, 1 red).",
-     "cmd": "색상 번호"
+     "text": "도면층 목록에서 바꿀 도면층의 ① 색상 칸을 클릭한다. (선종류는 ② 칸 → 5번)",
+     "img": "img/s03-palette.jpg"
     },
     {
-     "text": "선종류 칸 클릭 → '로드' → acadiso.lin 에서 HIDDEN, CENTER, PHANTOM 을 Ctrl로 함께 선택해 로드 → 해당 도면층에 지정. 완성 화면:",
+     "text": "'색상 선택' 창이 뜬다. 아래 기본 색 줄에서 고르거나 '색상' 칸에 번호를 입력 → 확인.",
+     "img": "img/s03-color.jpg",
+     "cmd": "번호 → Enter",
+     "note": [
+      "1 red|중심선, 가상선, 가는선",
+      "2 yellow|숨은선, 문자",
+      "3 green|외형선",
+      "4 cyan|윤곽선",
+      "팁|색 이름 대신 번호만 입력해도 된다 (예: 4 → 하늘색)"
+     ]
+    },
+    {
+     "text": "② 선종류 칸 클릭 → '선종류 선택' 창 → ① 로드(L)… 클릭.",
+     "img": "img/s03-lt-select.jpg"
+    },
+    {
+     "text": "'선종류 로드 또는 다시 로드' 창(acadiso.lin)에서 ② 필요한 선종류 선택 → 확인. 목록을 클릭하고 이름을 입력하면 바로 찾아간다.",
+     "img": "img/s03-lt-load.jpg",
+     "note": [
+      "여러 개 한 번에|Ctrl을 누른 채 HIDDEN, CENTER, PHANTOM 함께 선택",
+      "숨은선|HIDDEN (짧은 간격은 HIDDEN2)",
+      "중심선|CENTER (짧은 간격은 CENTER2)",
+      "가상선|PHANTOM (짧은 간격은 PHANTOM2)"
+     ]
+    },
+    {
+     "text": "'선종류 선택' 창으로 돌아오면 ③ 로드된 목록에서 해당 선종류 선택 → ④ 확인. 나머지 도면층도 같은 방법으로 지정. 완성 화면:",
      "img": "img/s03-1.jpg"
     }
    ],
