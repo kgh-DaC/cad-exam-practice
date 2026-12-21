@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Malgun Gothic, sans-serif">
+  <rect width="640" height="380" fill="#fff"/>
+  <!-- planes -->
+  <line x1="260" y1="30" x2="260" y2="350" stroke="#1f4fa8" stroke-width="4"/>
+  <line x1="40" y1="190" x2="480" y2="190" stroke="#1f4fa8" stroke-width="4"/>
+  <text x="268" y="46" font-size="15" fill="#1f4fa8" font-weight="bold">수직 투상면(정면)</text>
+  <text x="44" y="182" font-size="15" fill="#1f4fa8" font-weight="bold">수평 투상면(바닥)</text>
+  <!-- quadrant labels -->
+  <text x="370" y="115" font-size="22" fill="#888" text-anchor="middle" font-weight="bold">제1각</text>
+  <text x="150" y="115" font-size="22" fill="#888" text-anchor="middle" font-weight="bold">제2각</text>
+  <text x="150" y="320" font-size="22" fill="#c62828" text-anchor="middle" font-weight="bold">제3각</text>
+  <text x="370" y="320" font-size="22" fill="#888" text-anchor="middle" font-weight="bold">제4각</text>
+  <!-- object in 1st (dashed, 1각법) -->
+  <rect x="340" y="130" width="50" height="40" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="365" y="155" font-size="13" fill="#888" text-anchor="middle">1각법</text>
+  <!-- object in 3rd -->
+  <rect x="120" y="215" width="60" height="50" fill="#fde2e2" stroke="#c62828" stroke-width="3"/>
+  <text x="150" y="245" font-size="14" fill="#c62828" text-anchor="middle" font-weight="bold">물체</text>
+  <!-- eye -->
+  <g transform="translate(580,240)">
+    <ellipse rx="26" ry="15" fill="#fff" stroke="#333" stroke-width="2"/>
+    <circle r="8" fill="#333"/>
+    <text y="38" font-size="15" text-anchor="middle" fill="#333" font-weight="bold">눈</text>
+  </g>
+  <!-- sight line for 3각법 -->
+  <line x1="550" y1="240" x2="190" y2="240" stroke="#c62828" stroke-width="2" stroke-dasharray="8 5"/>
+  <polygon points="190,240 202,234 202,246" fill="#c62828"/>
+  <text x="420" y="268" font-size="14" fill="#c62828" text-anchor="middle">눈 → 투상면 → 물체 (3각법)</text>
+  <!-- arrow showing plane hit -->
+  <circle cx="260" cy="240" r="6" fill="#1f4fa8"/>
+</svg>
