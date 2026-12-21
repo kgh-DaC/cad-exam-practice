@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" font-family="Malgun Gothic, sans-serif">
+<style>.s{stroke:#c62828;stroke-width:1.6;fill:none}.t{font-size:15px;fill:#1f2d4d;font-family:Arial,sans-serif}.h{font-size:13px;fill:#fff;font-weight:bold}.c{font-size:15px;fill:#222}</style>
+<rect width="820" height="456" fill="#fff"/>
+<rect x="0" y="0" width="820" height="62" fill="#2f5597"/>
+<rect x="260" y="0" width="360" height="62" fill="#c62828"/>
+<text x="60.0" y="26" text-anchor="middle" class="h">다듬질 기호</text><text x="60.0" y="46" text-anchor="middle" class="h">(예전)</text>
+<text x="190.0" y="26" text-anchor="middle" class="h">KS B ISO 1302:1978</text><text x="190.0" y="46" text-anchor="middle" class="h">(예전 표기)</text>
+<text x="340.0" y="26" text-anchor="middle" class="h">KS B ISO 1302:2002</text><text x="340.0" y="46" text-anchor="middle" class="h">문자 기호 (신규)</text>
+<text x="520.0" y="26" text-anchor="middle" class="h">KS B ISO 1302:2002</text><text x="520.0" y="46" text-anchor="middle" class="h">Ra 기호 (신규)</text>
+<text x="670.0" y="26" text-anchor="middle" class="h">Ra 값</text><text x="670.0" y="46" text-anchor="middle" class="h">(μm)</text>
+<text x="770.0" y="26" text-anchor="middle" class="h">비교 게이지</text><text x="770.0" y="46" text-anchor="middle" class="h">번호</text>
+<rect x="0" y="62" width="820" height="78" fill="#fff" stroke="#c9d2e3"/>
+<rect x="260" y="62" width="360" height="78" fill="#fdecec" opacity="0.55"/>
+<path d="M38,110 q12,-14 24,0 t24,0" class="s"/>
+<polyline points="167.5,102.3 180.0,124.0 195.4,75.7" class="s"/><circle cx="180.0" cy="109.5" r="7.2" class="s"/>
+<polyline points="302.5,102.3 315.0,124.0 330.4,75.7" class="s"/><circle cx="315.0" cy="109.5" r="7.2" class="s"/>
+<polyline points="467.5,102.3 480.0,124.0 495.4,75.7" class="s"/><circle cx="480.0" cy="109.5" r="7.2" class="s"/>
+<text x="720.0" y="106.0" text-anchor="middle" class="c">특별히 규정하지 않음</text>
+<rect x="0" y="140" width="820" height="78" fill="#f3f6fb" stroke="#c9d2e3"/>
+<rect x="260" y="140" width="360" height="78" fill="#fdecec" opacity="0.55"/>
+<polygon points="53.0,184 67.0,184 60.0,196" class="s" fill="none"/>
+<polyline points="167.5,180.3 180.0,202.0 195.4,153.7" class="s"/><line x1="167.5" y1="180.3" x2="192.5" y2="180.3" class="s"/><text x="181.2" y="176.0" class="t" text-anchor="end">12.5</text>
+
+<polyline points="302.5,180.3 315.0,202.0 330.4,153.7" class="s"/><line x1="330.4" y1="153.7" x2="361.4" y2="153.7" class="s"/><text x="344.6" y="172.3" class="t">w</text>
+<polyline points="457.5,180.3 470.0,202.0 485.4,153.7" class="s"/><line x1="457.5" y1="180.3" x2="482.5" y2="180.3" class="s"/><line x1="485.4" y1="153.7" x2="556.7" y2="153.7" class="s"/><text x="492.8" y="172.3" class="t">Ra 12.5</text>
+<text x="670.0" y="184.0" text-anchor="middle" class="c">Ra 12.5</text>
+<text x="770.0" y="184.0" text-anchor="middle" class="c">N10</text>
+<rect x="0" y="218" width="820" height="78" fill="#fff" stroke="#c9d2e3"/>
+<rect x="260" y="218" width="360" height="78" fill="#fdecec" opacity="0.55"/>
+<polygon points="46.0,262 60.0,262 53.0,274" class="s" fill="none"/><polygon points="60.0,262 74.0,262 67.0,274" class="s" fill="none"/>
+<polyline points="167.5,258.3 180.0,280.0 195.4,231.7" class="s"/><line x1="167.5" y1="258.3" x2="192.5" y2="258.3" class="s"/><text x="181.2" y="254.0" class="t" text-anchor="end">3.2</text>
+
+<polyline points="302.5,258.3 315.0,280.0 330.4,231.7" class="s"/><line x1="330.4" y1="231.7" x2="361.4" y2="231.7" class="s"/><text x="344.6" y="250.3" class="t">x</text>
+<polyline points="457.5,258.3 470.0,280.0 485.4,231.7" class="s"/><line x1="457.5" y1="258.3" x2="482.5" y2="258.3" class="s"/><line x1="485.4" y1="231.7" x2="556.7" y2="231.7" class="s"/><text x="492.8" y="250.3" class="t">Ra 3.2</text>
+<text x="670.0" y="262.0" text-anchor="middle" class="c">Ra 3.2</text>
+<text x="770.0" y="262.0" text-anchor="middle" class="c">N8</text>
+<rect x="0" y="296" width="820" height="78" fill="#f3f6fb" stroke="#c9d2e3"/>
+<rect x="260" y="296" width="360" height="78" fill="#fdecec" opacity="0.55"/>
+<polygon points="39.0,340 53.0,340 46.0,352" class="s" fill="none"/><polygon points="53.0,340 67.0,340 60.0,352" class="s" fill="none"/><polygon points="67.0,340 81.0,340 74.0,352" class="s" fill="none"/>
+<polyline points="167.5,336.3 180.0,358.0 195.4,309.7" class="s"/><line x1="167.5" y1="336.3" x2="192.5" y2="336.3" class="s"/><text x="181.2" y="332.0" class="t" text-anchor="end">0.8</text>
+
+<polyline points="302.5,336.3 315.0,358.0 330.4,309.7" class="s"/><line x1="330.4" y1="309.7" x2="361.4" y2="309.7" class="s"/><text x="344.6" y="328.3" class="t">y</text>
+<polyline points="457.5,336.3 470.0,358.0 485.4,309.7" class="s"/><line x1="457.5" y1="336.3" x2="482.5" y2="336.3" class="s"/><line x1="485.4" y1="309.7" x2="556.7" y2="309.7" class="s"/><text x="492.8" y="328.3" class="t">Ra 0.8</text>
+<text x="670.0" y="340.0" text-anchor="middle" class="c">Ra 0.8</text>
+<text x="770.0" y="340.0" text-anchor="middle" class="c">N6</text>
+<rect x="0" y="374" width="820" height="78" fill="#fff" stroke="#c9d2e3"/>
+<rect x="260" y="374" width="360" height="78" fill="#fdecec" opacity="0.55"/>
+<polygon points="32.0,418 46.0,418 39.0,430" class="s" fill="none"/><polygon points="46.0,418 60.0,418 53.0,430" class="s" fill="none"/><polygon points="60.0,418 74.0,418 67.0,430" class="s" fill="none"/><polygon points="74.0,418 88.0,418 81.0,430" class="s" fill="none"/>
+<polyline points="167.5,414.3 180.0,436.0 195.4,387.7" class="s"/><line x1="167.5" y1="414.3" x2="192.5" y2="414.3" class="s"/><text x="181.2" y="410.0" class="t" text-anchor="end">0.2</text>
+
+<polyline points="302.5,414.3 315.0,436.0 330.4,387.7" class="s"/><line x1="330.4" y1="387.7" x2="361.4" y2="387.7" class="s"/><text x="344.6" y="406.3" class="t">z</text>
+<polyline points="457.5,414.3 470.0,436.0 485.4,387.7" class="s"/><line x1="457.5" y1="414.3" x2="482.5" y2="414.3" class="s"/><line x1="485.4" y1="387.7" x2="556.7" y2="387.7" class="s"/><text x="492.8" y="406.3" class="t">Ra 0.2</text>
+<text x="670.0" y="418.0" text-anchor="middle" class="c">Ra 0.2</text>
+<text x="770.0" y="418.0" text-anchor="middle" class="c">N4</text>
+<line x1="120" y1="0" x2="120" y2="452" stroke="#c9d2e3"/>
+<line x1="260" y1="0" x2="260" y2="452" stroke="#c9d2e3"/>
+<line x1="420" y1="0" x2="420" y2="452" stroke="#c9d2e3"/>
+<line x1="620" y1="0" x2="620" y2="452" stroke="#c9d2e3"/>
+<line x1="720" y1="0" x2="720" y2="62" stroke="#c9d2e3"/><line x1="720" y1="140" x2="720" y2="452" stroke="#c9d2e3"/>
+</svg>
